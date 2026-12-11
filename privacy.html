@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Infinity Mines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="tagline">Infinity Mines</p>
+  <p class="meta">Effective date: December 11, 2026</p>
+</header>
+<main>
+  <section class="card">
+    <h2>Overview</h2>
+    <p>Infinity Mines is a browser game shown as an overlay during <a href="https://www.youtube.com/InfinityLoops">Infinity Loops</a> live streams. It runs locally on the streamer's own computer as an OBS overlay. A small local server on that computer uses Google sign-in (OAuth) with the read-only permission <code>https://www.googleapis.com/auth/youtube.readonly</code> to read the live chat of the channel's own active broadcast, so viewers can play the game with chat commands like <strong>!dig</strong> and with chat votes.</p>
+  </section>
+  <section class="card">
+    <h2>What data is accessed</h2>
+    <ul>
+      <li>Information about the channel's own active live broadcast, used to find its live chat.</li>
+      <li>Live chat messages from that broadcast, including the public display names of the people who post them.</li>
+    </ul>
+    <p>The access is read-only. Infinity Mines does not post, edit, or delete anything on YouTube.</p>
+  </section>
+  <section class="card">
+    <h2>How the data is used and stored</h2>
+    <ul>
+      <li>Chat messages are processed in memory only, to run the game. They are not kept after that.</li>
+      <li>Display names of chatters are kept in local save data for a "top diggers" leaderboard. This save data is stored only locally, in the browser's local storage and in a JSON file on the streamer's computer.</li>
+      <li>The Google sign-in token is stored only on the streamer's computer.</li>
+      <li>No data is sent to any third party. Nothing is sold or shared. The game uses no ads and no analytics.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>Retention and removing access</h2>
+    <p>Local save data stays on the streamer's computer until it is deleted there. The streamer can revoke Infinity Mines' access to their Google account at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</p>
+  </section>
+  <section class="card">
+    <h2>Google and YouTube policies</h2>
+    <p>Infinity Mines' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>Infinity Mines uses YouTube API Services. By using it, the channel owner is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+    <p>Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  </section>
+  <section class="card">
+    <h2>Contact</h2>
+    <p>Questions about this policy can be sent through the Infinity Loops YouTube channel: <a href="https://www.youtube.com/InfinityLoops">https://www.youtube.com/InfinityLoops</a>.</p>
+  </section>
+  <p style="text-align:center"><a class="btn" href="index.html">Home</a></p>
+</main>
+<footer>
+  Infinity Mines &middot; <a href="index.html">Home</a> &middot; <a href="privacy.html">Privacy</a>
+</footer>
+</body>
+</html>
